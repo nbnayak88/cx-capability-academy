@@ -1,0 +1,24 @@
+# Architecting Intelligent Revenue Organizations — Real Estate Sector — Sprint
+
+**Pathway ID:** `PATH-CRM03-RE-Ultimate-Sprint`  
+**Catalog Index:** 6599  
+**Unit ID:** CRM03-RE  
+**Academy:** Customer Experience Academy (CRM)  
+**Series:** CRM03  
+**GICS Sector:** Real Estate (RE)  
+**Curriculum Tier:** Ultimate (Level 5)  
+**Learning Format:** Sprint  
+**Duration:** 1-2 weeks  
+**Township Occupancy:** Available
+
+## Learning objective
+Deliver a capstone revenue-operations blueprint with stage rules, controls and measures, with a simulation or digital-twin view of the design where useful. Applied via Sprint mode for Real Estate.
+
+## Student output
+End-to-end focused problem solving deliverable for sales and revenue operations
+
+## Architecture-first learning principle
+Teach sector and domain architecture through business outcomes, capabilities, value streams, information, governance, integration, and evidence. Product and vendor technologies are optional implementation examples. Reference applicable TOGAF, BIZBOK, BABOK, DAMA-DMBOK, APQC, GICS and other international frameworks.
+
+## Publication note
+This is a HUB catalog record, **not proof that a course is live or purchasable**. Township occupancy is not publication status. Allocated member names are intentionally excluded from the public repository for privacy.

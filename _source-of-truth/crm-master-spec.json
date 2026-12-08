@@ -1,0 +1,219 @@
+{
+ "version": "0.2",
+ "status": "Products confirmed by owner (Notion capability list, 2026-12-07); naming to be re-verified before build",
+ "reviewed": "2026-12-07",
+ "principle": "This file is the single source of truth for the CRM/CX series. Notion mirrors it; edit here first.",
+ "persona_source": "Case-study personas are shared with the HR series (same enterprises); stream roles and AI roles are synthetic.",
+ "streams": [
+  {
+   "code": "CRM01",
+   "folder": "CRM01-ACM1-Architecting-Connected-Customer-Enterprises",
+   "short": "ACM1",
+   "name": "Architecting Connected Customer Enterprises",
+   "product": "SAP Customer Data Cloud",
+   "note": "Product named by the owner (Notion capability list, 2026-12-07).",
+   "status": "Built (11 sectors)"
+  },
+  {
+   "code": "CRM02",
+   "folder": "CRM02-AMK2-Architecting-Autonomous-Customer-Engagement",
+   "short": "AMK2",
+   "name": "Architecting Autonomous Customer Engagement",
+   "product": "SAP Engagement Cloud (formerly SAP Emarsys)",
+   "note": "Proposed. SAP now presents Emarsys capabilities as SAP Engagement Cloud; existing Emarsys customers keep their solution.",
+   "status": "Built (11 sectors)"
+  },
+  {
+   "code": "CRM03",
+   "folder": "CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations",
+   "short": "ASL3",
+   "name": "Architecting Intelligent Revenue Organizations",
+   "product": "SAP Sales Cloud",
+   "note": "Product named by the owner (Notion capability list, 2026-12-07).",
+   "status": "Built (11 sectors)"
+  },
+  {
+   "code": "CRM04",
+   "folder": "CRM04-ACO4-Architecting-Digital-Commerce-Enterprises",
+   "short": "ACO4",
+   "name": "Architecting Digital Commerce Enterprises",
+   "product": "SAP Commerce Cloud",
+   "note": "Product named by the owner (Notion capability list, 2026-12-07).",
+   "status": "Built (11 sectors)"
+  },
+  {
+   "code": "CRM05",
+   "folder": "CRM05-ACS5-Architecting-Autonomous-Customer-Service",
+   "short": "ACS5",
+   "name": "Architecting Autonomous Customer Service",
+   "product": "SAP Service Cloud",
+   "note": "Product named by the owner (Notion capability list, 2026-12-07).",
+   "status": "Built (11 sectors)"
+  },
+  {
+   "code": "CRM06",
+   "folder": "CRM06-ACX6-Architecting-Exceptional-Customer-Experiences",
+   "short": "ACX6",
+   "name": "Architecting Exceptional Customer Experiences",
+   "product": "SAP CX with Qualtrics",
+   "note": "Product named by the owner (Notion capability list, 2026-12-07).",
+   "status": "Built (11 sectors)"
+  },
+  {
+   "code": "CRM07",
+   "folder": "CRM07-APR7-Architecting-Recurring-Revenue-Enterprises",
+   "short": "APR7",
+   "name": "Architecting Recurring Revenue Enterprises",
+   "product": "SAP Billing and Revenue Innovation Management (BRIM)",
+   "note": "Product named by the owner (Notion capability list, 2026-12-07).",
+   "status": "Built (11 sectors)"
+  },
+  {
+   "code": "CRM08",
+   "folder": "CRM08-AOF8-Architecting-Autonomous-Customer-Operations",
+   "short": "AOF8",
+   "name": "Architecting Autonomous Customer Operations",
+   "product": "SAP SD, OMS and CX Integration",
+   "note": "Product named by the owner (Notion capability list, 2026-12-07).",
+   "status": "Built (11 sectors)"
+  },
+  {
+   "code": "CRM09",
+   "folder": "CRM09-ADI9-Architecting-Customer-Intelligence",
+   "short": "ADI9",
+   "name": "Architecting Customer Intelligence",
+   "product": "SAP Analytics Cloud and Databricks for Customer Experience",
+   "note": "Product named by the owner (Notion capability list, 2026-12-07).",
+   "status": "Built (11 sectors)"
+  },
+  {
+   "code": "CRM10",
+   "folder": "CRM10-AEX0-Architecting-Digital-Customer-Experiences",
+   "short": "AEX0",
+   "name": "Architecting Digital Customer Experiences",
+   "product": "SAP Build, Work Zone and Experience Platforms",
+   "note": "Product named by the owner (Notion capability list, 2026-12-07).",
+   "status": "Built (11 sectors)"
+  },
+  {
+   "code": "CRM11",
+   "folder": "CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises",
+   "short": "AAI1",
+   "name": "Architecting AI-Powered Customer Enterprises",
+   "product": "SAP Business AI, Joule and AI Agents for Customer Experience",
+   "note": "Product named by the owner (Notion capability list, 2026-12-07).",
+   "status": "Built (11 sectors)"
+  },
+  {
+   "code": "CRM12",
+   "folder": "CRM12-AIG2-Architecting-Connected-Customer-Ecosystems",
+   "short": "AIG2",
+   "name": "Architecting Connected Customer Ecosystems",
+   "product": "SAP Integration Suite for Customer Experience",
+   "note": "Product named by the owner (Notion capability list, 2026-12-07).",
+   "status": "Built (11 sectors)"
+  }
+ ],
+ "sectors": {
+  "01-CRMxx-ENE-energy": {
+   "code": "OVE",
+   "short": "OmniVerse",
+   "sector": "Energy",
+   "lime": "sec_energy"
+  },
+  "02-CRMxx-MAT-materials": {
+   "code": "OMF",
+   "short": "OmniForge",
+   "sector": "Materials",
+   "lime": "sec_materials"
+  },
+  "03-CRMxx-IND-industrials": {
+   "code": "OW",
+   "short": "OmniWorks",
+   "sector": "Industrials",
+   "lime": "sec_industrials"
+  },
+  "04-CRMxx-CD-consumer-discretionary": {
+   "code": "OVC",
+   "short": "OmniVibe",
+   "sector": "Consumer Discretionary",
+   "lime": "sec_discretionary"
+  },
+  "05-CRMxx-CS-consumer-staples": {
+   "code": "ODG",
+   "short": "OmniDaily",
+   "sector": "Consumer Staples",
+   "lime": "sec_staples"
+  },
+  "06-CRMxx-HC-health-care": {
+   "code": "OHS",
+   "short": "OmniHealth",
+   "sector": "Health Care",
+   "lime": "sec_healthcare"
+  },
+  "07-CRMxx-FIN-financials": {
+   "code": "OCF",
+   "short": "OmniCapital",
+   "sector": "Financials",
+   "lime": "sec_financials"
+  },
+  "08-CRMxx-IT-information-technology": {
+   "code": "OTS",
+   "short": "OmniTech",
+   "sector": "Information Technology",
+   "lime": "sec_it"
+  },
+  "09-CRMxx-COM-communication-services": {
+   "code": "OCN",
+   "short": "OmniConnect",
+   "sector": "Communication Services",
+   "lime": "sec_communication"
+  },
+  "10-CRMxx-UT-utilities": {
+   "code": "OGU",
+   "short": "OmniGrid",
+   "sector": "Utilities",
+   "lime": "sec_utilities"
+  },
+  "11-CRMxx-RE-real-estate": {
+   "code": "OSP",
+   "short": "OmniSpace",
+   "sector": "Real Estate",
+   "lime": "sec_realestate"
+  }
+ },
+ "pack_counts": {
+  "personas": 34,
+  "requirements": 500,
+  "stories": 500,
+  "tests": 506,
+  "usecases": 12,
+  "prompts": 60,
+  "skills": 16
+ },
+ "id_patterns": {
+  "req": "<CODE>-CR<NN>-NNN",
+  "story": "US-<CODE>-NNN",
+  "test": "TC-<CODE>-NNN",
+  "usecase": "AIU-<CODE>-NN",
+  "prompt": "PR-<CODE>-NNN"
+ },
+ "sources_crm02": [
+  {
+   "name": "SAP — SAP Engagement Cloud (formerly SAP Emarsys), product overview",
+   "url": "https://www.sap.com/products/crm/engagement-cloud.html"
+  },
+  {
+   "name": "SAP — SAP Emarsys features",
+   "url": "https://www.sap.com/products/crm/emarsys/features.html"
+  },
+  {
+   "name": "SAP — SAP Emarsys Customer Engagement functional specifications (2025 PDF)",
+   "url": "https://assets.cdn.sap.com/agreements/product-policy/css/service-specifications/sap-emarsys-customer-engagement-functional-specifications-english-v1-2025.pdf"
+  },
+  {
+   "name": "SAP Community — Emarsys topic page",
+   "url": "https://pages.community.sap.com/topics/emarsys"
+  }
+ ]
+}
