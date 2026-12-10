@@ -116,8 +116,15 @@ def do_page(t, D, off):
     return set_js(t, D)
 
 
+COVER = '<style id="sla-cover">.screen{{background:linear-gradient(135deg,{a},{b})}}.screen>.hero,.screen>main{{background:transparent}}</style>'
+
+
 def do_landing(t, D):
     t = set_head(t, True)
+    if D.get("cover"):
+        cv = COVER.format(a=D["cover"][0], b=D["cover"][1])
+        t = re.sub(r'<style id="sla-cover">.*?</style>', "", t, flags=re.S)
+        t = t.replace("</head>", cv + "</head>", 1)
     q = D["quotes"][0]
     band = f'<p class="lq" id="lq"><span>&ldquo;{E(q[0])}&rdquo;</span><b>&mdash; {E(q[1])}</b></p>'
     if 'id="lq"' in t:
