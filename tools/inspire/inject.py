@@ -116,13 +116,13 @@ def do_page(t, D, off):
     return set_js(t, D)
 
 
-COVER = '<style id="sla-cover">.screen{{background:linear-gradient(135deg,{a},{b})}}.screen>.hero,.screen>main{{background:transparent}}.hero .brand,.hero .brand span,.hero .lead,.hero .lead strong,.hero .proof{{color:#0B2A14}}.hero h1{{color:#0B2A14}}.hero h1 em{{color:#0E4D2A}}footer{{background:linear-gradient(90deg,#56C79A,#E8F8FF);color:#0B2A14;border-top:1px solid rgba(14,77,42,.18)}}footer .sla-verse,footer .sla-verse span{{color:#0B2A14}}footer .sla-verse b{{color:#0E4D2A}}footer .sla-soft4{{background:rgba(255,255,255,.75);color:#14361f;box-shadow:0 2px 8px rgba(14,77,42,.08)}}footer .sla-soft4 b{{color:#1F7A55}}footer .credit,footer .credit a{{color:#0B2A14}}.brand{{color:#0B2A14}}.motto{{background:#0E4D2A;color:#fff}}.cta{{background:#0E4D2A;color:#fff;box-shadow:0 6px 16px rgba(14,77,42,.28)}}.cta:hover{{background:#1F7A55}}.lq{{border-left-color:#2E9E78;background:rgba(255,255,255,.85)}}.lq b{{color:#1F7A55}}main a{{border-left-color:#2E9E78;box-shadow:0 3px 10px rgba(14,77,42,.1)}}main small{{color:#1F7A55}}.photos img{{background:#CFEFE3}}:focus-visible{{outline-color:#0E4D2A}}</style>'
+COVER = '<style id="sla-cover">.screen{background:#3f7d1a linear-gradient(160deg,#0B0B0B 0%,#17300a 22%,#3f7d1a 55%,#78B62E 80%,#C6EE74 100%)}.screen>.hero,.screen>main{background:transparent}.hero .brand,.hero .brand span{color:#d9f5a8}.hero h1{color:#fff}.hero h1 em{color:#C6EE74}.hero .lead{color:#f1fbdc}.hero .lead strong{color:#fff}.hero .proof{color:#eaf8cf}.motto{background:#C6EE74;color:#0B0B0B}.cta{background:#92D337;color:#0B0B0B;box-shadow:0 6px 16px rgba(0,0,0,.3)}.cta:hover{background:#a6e54d}.lq{border-left-color:#92D337;background:#F9FCF2;color:#14361f}.lq b{color:#3f7d1a}main a{border-left-color:#78B62E;box-shadow:0 3px 12px rgba(0,0,0,.18)}main small{color:#2E5A12}.photos img{background:#2E5A12}footer{background:linear-gradient(90deg,#0B0B0B,#17300a 55%,#2E5A12);color:#f1fbdc;border-top:1px solid rgba(198,238,116,.25)}footer .sla-verse,footer .sla-verse span{color:#f1fbdc}footer .sla-verse b{color:#d9f5a8}footer .sla-soft4{background:rgba(255,255,255,.08);color:#eaf8cf;box-shadow:none}footer .sla-soft4 b{color:#C6EE74}footer .credit,footer .credit a{color:#eaf8cf}:focus-visible{outline-color:#C6EE74}</style>'
 
 
 def do_landing(t, D):
     t = set_head(t, True)
     if D.get("cover"):
-        cv = COVER.format(a=D["cover"][0], b=D["cover"][1])
+        cv = COVER
         t = re.sub(r'<style id="sla-cover">.*?</style>', "", t, flags=re.S)
         t = t.replace("</head>", cv + "</head>", 1)
     q = D["quotes"][0]
