@@ -5,7 +5,7 @@ FN = "Dr. Niladri Bihari Nayak, Founder and Enterprise Architect, SuccessLabs Ac
 
 HR = dict(
     name="HR",
-    cover=("#58C59A", "#E6F9EC"),
+    cover=("#56C79A", "#E8F8FF"),
     shlokas=[
         ("विद्या ददाति विनयं विनयाद् याति पात्रताम्।", "Hitopadesha", "Knowledge gives humility, and humility makes one worthy."),
         ("योगः कर्मसु कौशलम्।", "Bhagavad Gita 2.50", "Yoga is skill in action."),
@@ -48,7 +48,7 @@ HR = dict(
 
 CX = dict(
     name="CX",
-    cover=("#E988A1", "#FFF0F3"),
+    cover=("#56C79A", "#E8F8FF"),
     shlokas=[
         ("अतिथिदेवो भव।", "Taittiriya Upanishad 1.11.2", "Treat the guest as divine."),
         ("सत्यं ब्रूयात् प्रियं ब्रूयात्।", "Manusmriti 4.138", "Speak the truth, and speak it kindly."),

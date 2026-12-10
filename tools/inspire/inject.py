@@ -116,7 +116,7 @@ def do_page(t, D, off):
     return set_js(t, D)
 
 
-COVER = '<style id="sla-cover">.screen{{background:linear-gradient(135deg,{a},{b})}}.screen>.hero,.screen>main{{background:transparent}}</style>'
+COVER = '<style id="sla-cover">.screen{{background:linear-gradient(135deg,{a},{b})}}.screen>.hero,.screen>main{{background:transparent}}.hero .brand,.hero .brand span,.hero .lead,.hero .lead strong,.hero .proof{{color:#0B2A14}}.hero h1{{color:#0B2A14}}.hero h1 em{{color:#0E4D2A}}</style>'
 
 
 def do_landing(t, D):
