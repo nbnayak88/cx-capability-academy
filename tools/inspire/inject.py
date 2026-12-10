@@ -116,7 +116,7 @@ def do_page(t, D, off):
     return set_js(t, D)
 
 
-COVER = '<style id="sla-cover">.screen{{background:linear-gradient(135deg,{a},{b})}}.screen>.hero,.screen>main{{background:transparent}}.hero .brand,.hero .brand span,.hero .lead,.hero .lead strong,.hero .proof{{color:#0B2A14}}.hero h1{{color:#0B2A14}}.hero h1 em{{color:#0E4D2A}}</style>'
+COVER = '<style id="sla-cover">.screen{{background:linear-gradient(135deg,{a},{b})}}.screen>.hero,.screen>main{{background:transparent}}.hero .brand,.hero .brand span,.hero .lead,.hero .lead strong,.hero .proof{{color:#0B2A14}}.hero h1{{color:#0B2A14}}.hero h1 em{{color:#0E4D2A}}footer{{background:linear-gradient(90deg,#56C79A,#E8F8FF);color:#0B2A14;border-top:1px solid rgba(14,77,42,.18)}}footer .sla-verse,footer .sla-verse span{{color:#0B2A14}}footer .sla-verse b{{color:#0E4D2A}}footer .sla-soft4{{background:rgba(255,255,255,.75);color:#14361f;box-shadow:0 2px 8px rgba(14,77,42,.08)}}footer .sla-soft4 b{{color:#1F7A55}}footer .credit,footer .credit a{{color:#0B2A14}}.brand{{color:#0B2A14}}.motto{{background:#0E4D2A;color:#fff}}.cta{{background:#0E4D2A;color:#fff;box-shadow:0 6px 16px rgba(14,77,42,.28)}}.cta:hover{{background:#1F7A55}}.lq{{border-left-color:#2E9E78;background:rgba(255,255,255,.85)}}.lq b{{color:#1F7A55}}main a{{border-left-color:#2E9E78;box-shadow:0 3px 10px rgba(14,77,42,.1)}}main small{{color:#1F7A55}}.photos img{{background:#CFEFE3}}:focus-visible{{outline-color:#0E4D2A}}</style>'
 
 
 def do_landing(t, D):
