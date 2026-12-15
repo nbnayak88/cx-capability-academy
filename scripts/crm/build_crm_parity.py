@@ -649,13 +649,14 @@ def patch_case_page(c, T):
              ("doc/", "DOC ONLINE", "Solution blueprint", "A readable document with contents and an appendix of requirements, with a .docx download."),
              ("ai-codex/", "AI CODEX", f"AI prompt library ({len(c['lib'])} prompts)", "Copy-ready prompts by category, stage and owner, with a human check."),
              ("ai-skills/", "AI SKILLS", f"AI skill library ({c['spec']['counts']['skills']} SKILL.md files)", "Skill files per AI use case plus utility skills."),
-             ("talent/", "TALENT ARCHITECTURE", "Jobs, families, skills and career paths", f"{len(T['Jobs'])-1} jobs in {len(T['Job Families'])-1} families and {len(T['Skill Taxonomy'])-1} skills.")]
+             ("talent/", "TALENT ARCHITECTURE", "Jobs, families, skills and career paths", f"{len(T['Jobs'])-1} jobs in {len(T['Job Families'])-1} families and {len(T['Skill Taxonomy'])-1} skills."),
+             ("wef-2027/", "WORKFORCE OUTLOOK", "WEF 2027 workforce outlook", "Roles, skills and workforce signals for this sector, from the WEF Future of Jobs Report 2027.")]
     sec = ('<section class="article" id="resources"><h2>Online resources and libraries</h2><p class="lead">Each resource opens in the browser and offers a download.</p><div class="grid">'
            + "".join(f'<a class="card" href="{h}"><span class="k">{k}</span><b>{e(b)}</b><small>{e(s)}</small><span class="go">Open →</span></a>' for h, k, b, s in cards)
            + '</div><p class="note">The talent architecture is a proposed starting taxonomy for validation. AI prompts and skills never decide about a person, and a named human reviews every output. Nothing here is tenant-tested.</p></section>')
     page, n = re.subn(r'<section class="article" id="resources">.*?</section>', lambda m: sec, page, count=1, flags=re.S)
     assert n == 1, c["dir"]
-    page = re.sub(r'(<span class="k">ONLINE RESOURCES</span><b>)[^<]*(</b><small>)[^<]*(</small>)', r"\1Workbook, deck, doc, libraries, talent\2Six online resources, each with a download.\3", page)
+    page = re.sub(r'(<span class="k">ONLINE RESOURCES</span><b>)[^<]*(</b><small>)[^<]*(</small>)', r"\1Workbook, deck, doc, libraries, talent\2Seven online resources, each with a download.\3", page)
     for lv in LEVELS[2:]:
         page = re.sub(rf'<a href="[^"]*/{lv[0]}/bootcamp[^"]*"( rel="noopener")?>[^<]*</a>', f'<a href="{rel(level_dir(c, lv), c["dir"])}/">Practice prompts</a>', page)
     page = re.sub(r"(AI prompts</t[dh]>\s*<td[^>]*>)\d+(</td>)", rf"\g<1>{len(c['lib'])}\g<2>", page)
