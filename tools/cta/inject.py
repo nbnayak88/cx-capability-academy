@@ -162,6 +162,25 @@ def inject_finance_webinar(source, relative_path):
     return source[:offset] + WEBINAR + "\n" + source[offset:]
 
 
+AI_SRC = "https://nbnayak88.github.io/learning-township/assets/success-ai.js"
+AI_BLOCK = f'<!-- sla-success-ai:begin --><script src="{AI_SRC}" defer></script><!-- sla-success-ai:end -->'
+RE_AI = re.compile(r"<!-- sla-success-ai:begin -->.*?<!-- sla-success-ai:end -->(?:\r?\n)?", re.S)
+
+
+def inject_success_ai(source):
+    """One shared Success AI assistant: a single script include, defined in assets/success-ai.js.
+
+    The widget reads each page's own title and description, so one file serves every page.
+    A page opts out with <meta name="sla-ai" content="off"> (handled inside the script).
+    """
+    source = RE_AI.sub("", source)
+    if not RE_HTML.search(source):
+        return source
+    closing = RE_BODY.search(source) or RE_HTML_END.search(source)
+    offset = closing.start() if closing else len(source)
+    return source[:offset] + AI_BLOCK + "\n" + source[offset:]
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("site", type=Path)
@@ -176,6 +195,7 @@ def main():
         original = path.read_text(encoding="utf-8")
         output, is_eligible = inject(original)
         output = inject_finance_webinar(output, path.relative_to(args.site))
+        output = inject_success_ai(output)
         eligible += int(is_eligible)
         if original != output:
             changed += 1
