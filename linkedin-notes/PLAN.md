@@ -31,7 +31,7 @@ Title banner, eight numbered boxes in two columns, key terms table, one practica
 
 | # | Stream | Product | Origin Story theme |
 |---|---|---|---|
-| CRM01 | Architecting Connected Customer Enterprises | SAP Customer Data Cloud | The customer record that belonged to three different customers |
+| CRM01 | Architecting Connected Customer Enterprises | SAP Customer Data Cloud | The record that belonged to three customers |
 | CRM02 | Architecting Autonomous Customer Engagement | SAP Engagement Cloud (formerly SAP Emarsys) | The campaign that reached a customer who had said no |
 | CRM03 | Architecting Intelligent Revenue Organizations | SAP Sales Cloud | The attractive quote that promised energy nobody had confirmed |
 | CRM04 | Architecting Digital Commerce Enterprises | SAP Commerce Cloud | The checkout was successful; the purchase was still uncertain |
@@ -51,10 +51,10 @@ Title banner, eight numbered boxes in two columns, key terms table, one practica
 
 | Wk | Tuesday | Note |
 |---|---|---|
-| 1 | 2027-01-05 | CRM01 Origin Story: The Customer Record That Belonged to Three Different Customers |
-| 2 | 2027-01-12 | CRM02 Origin Story: The Campaign That Reached a Customer Who Had Said No |
-| 3 | 2027-01-19 | CRM03 Origin Story: The Attractive Quote That Promised Energy Nobody Had Confirmed |
-| 4 | 2027-01-26 | CRM04 Origin Story: The Checkout Was Successful; the Purchase Was Still Uncertain |
+| 1 | 2027-01-05 | CRM01 Origin Story: The Record That Belonged to Three Customers |
+| 2 | 2027-01-12 | CRM02 Origin Story: The Campaign Sent to a Customer Who Said No |
+| 3 | 2027-01-19 | CRM03 Origin Story: The Quote That Promised Unconfirmed Energy |
+| 4 | 2027-01-26 | CRM04 Origin Story: The Checkout Worked, the Purchase Did Not |
 | 5 | 2027-02-02 | CRM05 Origin Story: The Case Was Closed while the Customer Still Had No Answer |
 | 6 | 2027-02-09 | CRM06 Origin Story: The Loyalty Score Improved; the Customer Experience Did Not |
 | 7 | 2027-02-16 | CRM07 Origin Story: The Subscription Ended; the Invoices Kept Arriving |
